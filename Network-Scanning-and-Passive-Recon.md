@@ -37,3 +37,12 @@ For this assignment, our group has chosen to research  a medium-sized organizati
      - Individuals to target for social engineering
 
 The combination of passive reconnaissance techniques and tools allowed us to build a comprehensive profile of the organization, which could be used further investigations.
+
+Source Code:
+https://github.com/Annabelly22/git/blob/master/portscanner.sh  
+
+## /dev/tcp/host/port
+The /dev/tcp/host/port is not an actual file stored on the filesystem. It's a feature provided by Bash that allows network communication directly from within the shell.This feature lets you open TCP connections and interact with network services directly from the command line
+To test if a particular port on a host is open, you can use:<br>
+
+timeout 1 bash -c "echo >/dev/tcp/hostname/port"
