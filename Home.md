@@ -1,6 +1,6 @@
 # Technical Journal for Ethical Hacking & Penetration Testing
 
-Welcome to my technical journal for the [Course Name] course. This journal will document my progress, notes, and key learnings throughout the course.
+Welcome to my technical journal for Ethical Hacking & Penetration Testing. This journal will document my progress, notes, and key learnings throughout the course.
 
 ## Course Journal Entries
 - [Week 1](journal/week1.md)
