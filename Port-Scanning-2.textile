@@ -1,0 +1,13 @@
+1. Filtered port does not necessarily mean open. It could be open, but Nmap actually doesn't know.
+2. We can enable Remote Desktop on Windows through GUI by going to: Settings - System - Remote Desktop - Enable Remote Desktop
+3. We can access Windows RDP from Kali with command: xfreerdp /u:USERNAME /p:PASSWORD /v:HOST (/p:PASSWORD parameter is not necessary, the password will then be prompted on the beginning of the session)
+4. We can scan a port with Nmap with the command: sudo nmap IP_OF_MACHINE -p PORT
+5. Nmap -sV flag: this flag attempts to get specific version information on a system.
+6. Nmap -A flag: this flag attempts OS Detection, Version detection, Script Scanning and traceroute on a system.
+7. Nmap scanning a range of ports: sudo nmap IP_OF_MACHINE -p PORTLIST (ex. 1-6000)
+8. We can enable file and printer sharing by going to Control Panel - Network and Sharing Center - Advanced sharing settings
+
+
+Reflection 
+This week's lab was pretty straight forward, I am really glad that I can understand Nmap and the protocols it uses better now.
+
