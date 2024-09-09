@@ -4,3 +4,8 @@
 4. Nmap uses destination TCP ports 80 and 443, along with the ICMP and ARP protocol (ARP is used only when the scan is run from a privileged user). Ping and fping only used the ICMP protocol, without the TCP ports and ARP.
 5. We can get the sweep3.txt file with all online IPs with Nmap (-sn option means no port scanning):  sudo nmap -n -vv -sn 10.0.5.2-50 | grep -v "host down" | grep "Nmap scan report for" | cut -d " " -f 5 > sweep3.txt
 
+Reflections
+1. I struggled a bit to remove the ":" character from the end of the IP. By using the Internet I have solved the issue.
+2. I also struggled with empty lines in a sweep.txt file. By using the Internet I have solved the issue.
+3. I also struggled with fping error outputs, by using this site: https://www.mkssoftware.com/docs/man1/fping.1.asp and finding out about the -q option solved the issue. 
+
