@@ -1,0 +1,6 @@
+1. We can get the sweep.txt file with all online IPs with the command: for ip in $(seq 2 50); do ping -c 1 -W 0.3 10.0.5.$ip | grep "64 bytes from " | cut -d " " -f 4 | rev | cut --complement -c 1 | rev | while read line; do echo "$line"; done; done >> sweep.txt
+2. We can also get the same sweep2.txt file with fping: sudo fping -a -q -g -r 1 -t 300 10.0.5.2 10.0.5.50 | while read line; do echo "$line"; done; done >> sweep2.txt
+3. We can scan the host with Nmap (no port scanning): sudo nmap -sn IP_OF_HOST
+4. Nmap uses destination TCP ports 80 and 443, along with the ICMP and ARP protocol (ARP is used only when the scan is run from a privileged user). Ping and fping only used the ICMP protocol, without the TCP ports and ARP.
+5. We can get the sweep3.txt file with all online IPs with Nmap (-sn option means no port scanning):  sudo nmap -n -vv -sn 10.0.5.2-50 | grep -v "host down" | grep "Nmap scan report for" | cut -d " " -f 5 > sweep3.txt
+
