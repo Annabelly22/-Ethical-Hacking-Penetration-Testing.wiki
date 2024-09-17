@@ -1,0 +1,9 @@
+DNS Enumeration is a process in which we can gather information about DNS records on a server. When we gain access to those records, we can potentially get target computer names, subdomains and IP addresses.
+
+**Commands used:**
+
+nmap CIDR --open -p 53 -Pn -oG dns-servers2.txt - this command skips host discovery, only scans a single TCP port across the network and only reports open ports
+sudo nmap -sL CIDR --dns-servers 10.0.5.22 - this command outputs targets and performs reverse lookup
+
+Lab conducted:
+In this lab I wrote a new port scanner script and a new DNS resolver script. I also used NMAP to find DNS servers and to do reverse lookup. Finally, I successfully used dig to do a zone transfer. This was a fun lab to do and I am glad to have this in my tech journal.
