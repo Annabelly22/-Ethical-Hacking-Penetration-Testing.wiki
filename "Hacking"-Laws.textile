@@ -1,0 +1,17 @@
+Deliverable 1
+Pentesters must ensure they have authorization for accessing the systems they are testing. Any test that involves financial or government systems requires explicit authorization (written in the first place). Also, pentesters must avoid testing techniques that could harm the computer system or network unless they have explicit authorization that they can do that kind of testing. Finally, pentesters should avoid sharing passwords outside the scope of testing.
+
+Deliverable 2
+Any access to a system must be explicitly authorized by the institution/company. Pentesters should have a written consent or agreement (Rules of Engagement) that clearly defines their authority to test the specific systems. Pentesters must also avoid engaging in activities that could violate Title 13, even as part of a simulated attack. This includes accessing systems for accessing sensitive data or impersonation in ways not authorized by the client. Also, pentesters must avoid performing tests that can harm a system (example: DDOS attacks, deleting or modifying data) unless explicitly authorized.
+
+Deliverable 3
+Brief description:
+In October 2021, Seyyed Mohammad Hosein Musa Kazemi and Sajjad Kashian were indicted by a US grand jury for their involvement in a cyber campaign aimed at the 2020 US Presidential Election. Their actions included unauthorized access to voters' personal data from the state election websites and voter intimidation by sending emails to tens of thousands of citizens.
+
+Motive:
+I think their motive was to try and influence the election by creating fear, undermining public confidence and discouraging the citizens' participation in the election.
+
+Intent:
+I think their intent was to destabilize the US politics and weaken the credibility of future elections.
+
+Sources: https://www.justice.gov/d9/press-releases/attachments/2021/11/18/u.s._v._seyyed_mohammad_hosein_et_al_signed_indictment_redacted.pdf, https://www.fbi.gov/wanted/cyber/iranian-interference-in-2020-us-elections
